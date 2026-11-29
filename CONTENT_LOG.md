@@ -36,4 +36,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-11-30 | Carousel (6) | 4 things my warm-up taught me — 11:30 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-warm-up-lessons | approved |
 | 2026-11-29 | Reel (35s text) | Sunday reset: the 3 things I do on my rest day — 14:30, moved to 20:27 (late approval) | posts/2026-11-29-sunday-reset | published 2026-11-29 20:27 (media 17999936052023623) |
 | 2026-11-30 | Carousel (6) | How I come back after time off — 18:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-coming-back | approved |
-| 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | approved |
+| 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | published 2026-11-29 21:01 (media 17889821562625460) |
