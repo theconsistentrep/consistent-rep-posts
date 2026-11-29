@@ -32,8 +32,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-11-28 | Reel (35s text) | Future me says thanks — 14:30 | posts/2026-11-28-future-me | published 2026-11-28 14:32 (media 18014044439776110) |
 | 2026-11-28 | Reel (35s text) | Tag your gym buddy (share/tag CTA) — 18:00 | posts/2026-11-28-tag-your-gym-buddy | published 2026-11-28 18:01 (media 18120347231593284) |
 | 2026-11-28 | Carousel (6) | 4 things rest days taught me — 21:00 (moved from 2026-11-27; publish already scheduled from the 2026-11-27 session) | posts/2026-11-27-rest-days | published 2026-11-28 21:01 (media 18006991536030833) |
-| 2026-11-29 | Reel (35s text) | Keep the small promises — 08:00 | posts/2026-11-29-small-promises | draft |
-| 2026-11-29 | Carousel (6) | 4 things my warm-up taught me — 11:30 | posts/2026-11-29-warm-up-lessons | draft |
-| 2026-11-29 | Reel (35s text) | Sunday reset: the 3 things I do on my rest day — 14:30 | posts/2026-11-29-sunday-reset | draft |
-| 2026-11-29 | Carousel (6) | How I come back after time off — 18:00 | posts/2026-11-29-coming-back | draft |
-| 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | draft |
+| 2026-11-30 | Reel (35s text) | Keep the small promises — 08:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-small-promises | approved |
+| 2026-11-30 | Carousel (6) | 4 things my warm-up taught me — 11:30 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-warm-up-lessons | approved |
+| 2026-11-29 | Reel (35s text) | Sunday reset: the 3 things I do on my rest day — 14:30, moved to 20:27 (late approval) | posts/2026-11-29-sunday-reset | published 2026-11-29 20:27 (media 17999936052023623) |
+| 2026-11-30 | Carousel (6) | How I come back after time off — 18:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-coming-back | approved |
+| 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | approved |
