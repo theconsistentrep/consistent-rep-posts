@@ -35,7 +35,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-11-30 | Reel (35s text) | Keep the small promises — 08:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-small-promises | published 2026-11-30 08:00 (media 17973559707204654) |
 | 2026-11-30 | Carousel (6) | 4 things my warm-up taught me — 11:30 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-warm-up-lessons | published 2026-11-30 11:31 (media 18126476716983625) |
 | 2026-11-29 | Reel (35s text) | Sunday reset: the 3 things I do on my rest day — 14:30, moved to 20:27 (late approval) | posts/2026-11-29-sunday-reset | published 2026-11-29 20:27 (media 17999936052023623) |
-| 2026-11-30 | Carousel (6) | How I come back after time off — 18:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-coming-back | approved |
+| 2026-11-30 | Carousel (6) | How I come back after time off — 18:00 (moved from 2026-11-29; publish already scheduled from the 2026-11-29 session) | posts/2026-11-29-coming-back | published 2026-11-30 18:01 (media 18006075675037736) |
 | 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | published 2026-11-29 21:01 (media 17889821562625460) |
 | 2026-11-30 | Reel (35s text) | Monday glutes: the 3 moves I start my week with — 14:30 | posts/2026-11-30-monday-glutes | published 2026-11-30 14:31 (media 18036753884913504) |
 | 2026-11-30 | Reel (35s text) | Eyes on my own lane — 21:00 | posts/2026-11-30-own-lane | approved (publish scheduled from the 2026-11-29 session) |
