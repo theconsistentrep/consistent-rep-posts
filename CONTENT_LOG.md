@@ -39,8 +39,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-11-29 | Reel (35s text) | Notes for Monday me (save CTA) — 21:00 | posts/2026-11-29-notes-for-monday | published 2026-11-29 21:01 (media 17889821562625460) |
 | 2026-11-30 | Reel (35s text) | Monday glutes: the 3 moves I start my week with — 14:30 | posts/2026-11-30-monday-glutes | published 2026-11-30 14:31 (media 18036753884913504) |
 | 2026-11-30 | Reel (35s text) | Eyes on my own lane — 21:00 | posts/2026-11-30-own-lane | published 2026-11-30 21:01 (media 18058643162807739) |
-| 2026-12-01 | Reel (35s text) | Why I write every session down — 08:00 | posts/2026-12-01-written-down | draft |
-| 2026-12-01 | Carousel (6) | I filmed my sets for a month — 11:30 | posts/2026-12-01-filmed-my-sets | draft |
-| 2026-12-01 | Reel (35s text) | Tuesday shoulders & arms: the 3 moves I never rush — 14:30 | posts/2026-12-01-tuesday-shoulders-arms | draft |
-| 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00 | posts/2026-12-01-what-i-want-most | draft |
-| 2026-12-01 | Carousel (6) | One habit for all of December (comment CTA) — 21:00 | posts/2026-12-01-one-habit-december | draft |
+| 2026-12-01 | Reel (35s text) | Why I write every session down — 08:00 | posts/2026-12-01-written-down | approved |
+| 2026-12-01 | Carousel (6) | I filmed my sets for a month — 11:30 | posts/2026-12-01-filmed-my-sets | approved |
+| 2026-12-01 | Reel (35s text) | Tuesday shoulders & arms: the 3 moves I never rush — 14:30 | posts/2026-12-01-tuesday-shoulders-arms | approved |
+| 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00 | posts/2026-12-01-what-i-want-most | approved |
+| 2026-12-01 | Carousel (6) | One habit for all of December (comment CTA) — 21:00 | posts/2026-12-01-one-habit-december | approved |
