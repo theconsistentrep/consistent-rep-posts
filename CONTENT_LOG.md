@@ -42,5 +42,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-01 | Reel (35s text) | Why I write every session down — 08:00, moved to 12:13 (late approval) | posts/2026-12-01-written-down | published 2026-12-01 12:13 (media 17954232267055000) |
 | 2026-12-01 | Carousel (6) | I filmed my sets for a month — 11:30, moved to 14:43 (late approval) | posts/2026-12-01-filmed-my-sets | published 2026-12-01 14:45 (media 18082268498725104) |
 | 2026-12-01 | Reel (35s text) | Tuesday shoulders & arms: the 3 moves I never rush — 14:30, moved to 17:13 (late approval) | posts/2026-12-01-tuesday-shoulders-arms | published 2026-12-01 17:14 (media 18175722598484110) |
-| 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00, moved to 19:43 (late approval) | posts/2026-12-01-what-i-want-most | approved |
+| 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00, moved to 19:43 (late approval) | posts/2026-12-01-what-i-want-most | published 2026-12-01 19:45 (media 18111575957205145) |
 | 2026-12-01 | Carousel (6) | One habit for all of December (comment CTA) — 21:00, moved to 22:13 (late approval) | posts/2026-12-01-one-habit-december | approved |
