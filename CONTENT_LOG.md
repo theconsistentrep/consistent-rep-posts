@@ -45,7 +45,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00, moved to 19:43 (late approval) | posts/2026-12-01-what-i-want-most | published 2026-12-01 19:45 (media 18111575957205145) |
 | 2026-12-01 | Carousel (6) | One habit for all of December (comment CTA) — 21:00, moved to 22:13 (late approval) | posts/2026-12-01-one-habit-december | published 2026-12-01 22:14 (media 18083640539548445) |
 | 2026-12-02 | Reel (35s text) | The bad sessions count too — 08:00, moved to 08:31 (late approval) | posts/2026-12-02-bad-sessions-count | published 2026-12-02 08:31 (media 17999546517050622) |
-| 2026-12-02 | Carousel (6) | I stopped switching programs — 11:30 | posts/2026-12-02-one-plan | approved |
+| 2026-12-02 | Carousel (6) | I stopped switching programs — 11:30 | posts/2026-12-02-one-plan | published 2026-12-02 11:31 (media 17917925439280938) |
 | 2026-12-02 | Reel (35s text) | Wednesday back day: the 3 moves I build it on — 14:30 | posts/2026-12-02-wednesday-back-day | approved |
 | 2026-12-02 | Carousel (6) | Dark by half five: how I keep training in winter — 18:00 | posts/2026-12-02-dark-evenings | approved |
 | 2026-12-02 | Reel (35s text) | Midweek check-in: how many sessions so far? (comment CTA) — 21:00 | posts/2026-12-02-midweek-count | approved |
