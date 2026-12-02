@@ -47,5 +47,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-02 | Reel (35s text) | The bad sessions count too — 08:00, moved to 08:31 (late approval) | posts/2026-12-02-bad-sessions-count | published 2026-12-02 08:31 (media 17999546517050622) |
 | 2026-12-02 | Carousel (6) | I stopped switching programs — 11:30 | posts/2026-12-02-one-plan | published 2026-12-02 11:31 (media 17917925439280938) |
 | 2026-12-02 | Reel (35s text) | Wednesday back day: the 3 moves I build it on — 14:30 | posts/2026-12-02-wednesday-back-day | published 2026-12-02 14:32 (media 17944441083400034) |
-| 2026-12-02 | Carousel (6) | Dark by half five: how I keep training in winter — 18:00 | posts/2026-12-02-dark-evenings | approved |
+| 2026-12-02 | Carousel (6) | Dark by half five: how I keep training in winter — 18:00 | posts/2026-12-02-dark-evenings | published 2026-12-02 18:01 (media 18136221691687055) |
 | 2026-12-02 | Reel (35s text) | Midweek check-in: how many sessions so far? (comment CTA) — 21:00 | posts/2026-12-02-midweek-count | approved |
