@@ -44,8 +44,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-01 | Reel (35s text) | Tuesday shoulders & arms: the 3 moves I never rush — 14:30, moved to 17:13 (late approval) | posts/2026-12-01-tuesday-shoulders-arms | published 2026-12-01 17:14 (media 18175722598484110) |
 | 2026-12-01 | Reel (35s text) | What I want most vs. what I want now — 18:00, moved to 19:43 (late approval) | posts/2026-12-01-what-i-want-most | published 2026-12-01 19:45 (media 18111575957205145) |
 | 2026-12-01 | Carousel (6) | One habit for all of December (comment CTA) — 21:00, moved to 22:13 (late approval) | posts/2026-12-01-one-habit-december | published 2026-12-01 22:14 (media 18083640539548445) |
-| 2026-12-02 | Reel (35s text) | The bad sessions count too — 08:00 | posts/2026-12-02-bad-sessions-count | draft |
-| 2026-12-02 | Carousel (6) | I stopped switching programs — 11:30 | posts/2026-12-02-one-plan | draft |
-| 2026-12-02 | Reel (35s text) | Wednesday back day: the 3 moves I build it on — 14:30 | posts/2026-12-02-wednesday-back-day | draft |
-| 2026-12-02 | Carousel (6) | Dark by half five: how I keep training in winter — 18:00 | posts/2026-12-02-dark-evenings | draft |
-| 2026-12-02 | Reel (35s text) | Midweek check-in: how many sessions so far? (comment CTA) — 21:00 | posts/2026-12-02-midweek-count | draft |
+| 2026-12-02 | Reel (35s text) | The bad sessions count too — 08:00 (late approval, publishing now) | posts/2026-12-02-bad-sessions-count | approved |
+| 2026-12-02 | Carousel (6) | I stopped switching programs — 11:30 | posts/2026-12-02-one-plan | approved |
+| 2026-12-02 | Reel (35s text) | Wednesday back day: the 3 moves I build it on — 14:30 | posts/2026-12-02-wednesday-back-day | approved |
+| 2026-12-02 | Carousel (6) | Dark by half five: how I keep training in winter — 18:00 | posts/2026-12-02-dark-evenings | approved |
+| 2026-12-02 | Reel (35s text) | Midweek check-in: how many sessions so far? (comment CTA) — 21:00 | posts/2026-12-02-midweek-count | approved |
