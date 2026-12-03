@@ -51,6 +51,6 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-02 | Reel (35s text) | Midweek check-in: how many sessions so far? (comment CTA) — 21:00 | posts/2026-12-02-midweek-count | published 2026-12-02 21:02 (media 17872800897658860) |
 | 2026-12-03 | Reel (35s text) | I stopped saying "trying" — 08:00, moved to 08:28 (late approval) | posts/2026-12-03-someone-who-trains | published 2026-12-03 08:28 (media 17979777419939414) |
 | 2026-12-03 | Carousel (6) | Sore doesn't mean it worked — 11:30 | posts/2026-12-03-soreness | published 2026-12-03 11:31 (media 18111951920526196) |
-| 2026-12-03 | Reel (35s text) | Thursday legs: hamstrings, the 3 moves I use — 14:30 | posts/2026-12-03-thursday-hamstrings | approved |
+| 2026-12-03 | Reel (35s text) | Thursday legs: hamstrings, the 3 moves I use — 14:30 | posts/2026-12-03-thursday-hamstrings | published 2026-12-03 14:31 (media 18182905693451538) |
 | 2026-12-03 | Carousel (6) | For when it feels slow (4 lines) — 18:00 | posts/2026-12-03-slow-progress | approved |
 | 2026-12-03 | Reel (35s text) | Weekend plan: train, rest or both? (comment CTA) — 21:00 | posts/2026-12-03-weekend-plan | approved |
