@@ -53,4 +53,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-03 | Carousel (6) | Sore doesn't mean it worked — 11:30 | posts/2026-12-03-soreness | published 2026-12-03 11:31 (media 18111951920526196) |
 | 2026-12-03 | Reel (35s text) | Thursday legs: hamstrings, the 3 moves I use — 14:30 | posts/2026-12-03-thursday-hamstrings | published 2026-12-03 14:31 (media 18182905693451538) |
 | 2026-12-03 | Carousel (6) | For when it feels slow (4 lines) — 18:00 | posts/2026-12-03-slow-progress | published 2026-12-03 18:01 (media 18117239975463992) |
-| 2026-12-03 | Reel (35s text) | Weekend plan: train, rest or both? (comment CTA) — 21:00 | posts/2026-12-03-weekend-plan | approved |
+| 2026-12-03 | Reel (35s text) | Weekend plan: train, rest or both? (comment CTA) — 21:00 | posts/2026-12-03-weekend-plan | published 2026-12-03 21:01 (media 18354428371251177) |
