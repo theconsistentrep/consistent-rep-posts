@@ -58,4 +58,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-04 | Carousel (6) | I stopped going to failure — 11:30, moved to 11:38 (late approval) | posts/2026-12-04-stopped-going-to-failure | published 2026-12-04 11:40 (media 17998662891099996) |
 | 2026-12-04 | Reel (35s text) | Friday core: the 3 moves I finish my week with — 14:30 | posts/2026-12-04-friday-core | published 2026-12-04 14:31 (media 18115298825232743) |
 | 2026-12-04 | Carousel (6) | Notes to day-one me — 18:00 | posts/2026-12-04-notes-to-day-one-me | published 2026-12-04 18:01 (media 18137842294832043) |
-| 2026-12-04 | Reel (35s text) | One move forever (comment CTA) — 21:00 | posts/2026-12-04-one-move-forever | approved |
+| 2026-12-04 | Reel (35s text) | One move forever (comment CTA) — 21:00 | posts/2026-12-04-one-move-forever | published 2026-12-04 21:01 (media 18121455164084985) |
