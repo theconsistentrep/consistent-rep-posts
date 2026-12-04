@@ -54,7 +54,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-03 | Reel (35s text) | Thursday legs: hamstrings, the 3 moves I use — 14:30 | posts/2026-12-03-thursday-hamstrings | published 2026-12-03 14:31 (media 18182905693451538) |
 | 2026-12-03 | Carousel (6) | For when it feels slow (4 lines) — 18:00 | posts/2026-12-03-slow-progress | published 2026-12-03 18:01 (media 18117239975463992) |
 | 2026-12-03 | Reel (35s text) | Weekend plan: train, rest or both? (comment CTA) — 21:00 | posts/2026-12-03-weekend-plan | published 2026-12-03 21:01 (media 18354428371251177) |
-| 2026-12-04 | Reel (35s text) | I don't keep streaks anymore — 08:00, moved to now (late approval) | posts/2026-12-04-no-more-streaks | approved |
+| 2026-12-04 | Reel (35s text) | I don't keep streaks anymore — 08:00, moved to 09:09 (late approval) | posts/2026-12-04-no-more-streaks | published 2026-12-04 09:09 (media 17991136880883850) |
 | 2026-12-04 | Carousel (6) | I stopped going to failure — 11:30, moved to 11:38 (late approval) | posts/2026-12-04-stopped-going-to-failure | approved |
 | 2026-12-04 | Reel (35s text) | Friday core: the 3 moves I finish my week with — 14:30 | posts/2026-12-04-friday-core | approved |
 | 2026-12-04 | Carousel (6) | Notes to day-one me — 18:00 | posts/2026-12-04-notes-to-day-one-me | approved |
