@@ -59,8 +59,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-04 | Reel (35s text) | Friday core: the 3 moves I finish my week with — 14:30 | posts/2026-12-04-friday-core | published 2026-12-04 14:31 (media 18115298825232743) |
 | 2026-12-04 | Carousel (6) | Notes to day-one me — 18:00 | posts/2026-12-04-notes-to-day-one-me | published 2026-12-04 18:01 (media 18137842294832043) |
 | 2026-12-04 | Reel (35s text) | One move forever (comment CTA) — 21:00 | posts/2026-12-04-one-move-forever | published 2026-12-04 21:01 (media 18121455164084985) |
-| 2026-12-05 | Reel (35s text) | The regulars who taught me consistency — 08:00 | posts/2026-12-05-the-regulars | draft |
-| 2026-12-05 | Carousel (6) | What I got wrong about cardio — 11:30 | posts/2026-12-05-cardio-lessons | draft |
-| 2026-12-05 | Reel (35s text) | Saturday push: the 3 moves I start my weekend with — 14:30 | posts/2026-12-05-saturday-push | draft |
-| 2026-12-05 | Carousel (6) | Reminders for December — 18:00 | posts/2026-12-05-december-reminders | draft |
-| 2026-12-05 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 | posts/2026-12-05-new-here | draft |
+| 2026-12-05 | Reel (35s text) | The regulars who taught me consistency — 08:00, moved to 15:10 (late approval) | posts/2026-12-05-the-regulars | published 2026-12-05 15:10 (media 18130407475893097) |
+| 2026-12-05 | Carousel (6) | What I got wrong about cardio — 11:30, moved to 17:45 (late approval) | posts/2026-12-05-cardio-lessons | approved |
+| 2026-12-05 | Reel (35s text) | Saturday push: the 3 moves I start my weekend with — 14:30, moved to 20:15 (late approval) | posts/2026-12-05-saturday-push | approved |
+| 2026-12-05 | Carousel (6) | Reminders for December — 18:00, moved to 22:45 (late approval) | posts/2026-12-05-december-reminders | approved |
+| 2026-12-06 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-05 session) | posts/2026-12-05-new-here | approved |
