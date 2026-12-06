@@ -63,7 +63,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-05 | Carousel (6) | What I got wrong about cardio — 11:30, moved to 17:45 (late approval) | posts/2026-12-05-cardio-lessons | approved |
 | 2026-12-05 | Reel (35s text) | Saturday push: the 3 moves I start my weekend with — 14:30, moved to 20:15 (late approval) | posts/2026-12-05-saturday-push | published 2026-12-05 20:15 (media 18107076185527398) |
 | 2026-12-05 | Carousel (6) | Reminders for December — 18:00, moved to 22:45 (late approval) | posts/2026-12-05-december-reminders | published 2026-12-05 22:45 (media 17931542079431825) |
-| 2026-12-06 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-05 session) | posts/2026-12-05-new-here | approved |
+| 2026-12-06 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-05 session) | posts/2026-12-05-new-here | published 2026-12-06 21:00 (media 18105112742653720) |
 | 2026-12-06 | Reel (35s text) | A pace I can keep — 08:00 | posts/2026-12-06-a-pace-i-can-keep | draft |
 | 2026-12-06 | Carousel (6) | Why I dropped the weight — 11:30 | posts/2026-12-06-dropped-the-weight | draft |
 | 2026-12-06 | Reel (35s text) | Sunday at home: the 3 moves I do with one band — 14:30 | posts/2026-12-06-sunday-at-home | draft |
