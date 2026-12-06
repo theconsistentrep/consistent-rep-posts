@@ -2,13 +2,13 @@ import asyncio, sys
 from playwright.async_api import async_playwright
 BG="#16161A"; CREAM="#F4EFE8"; ACCENT="#FF6B3D"; MUTED="#A7A29A"
 scenes=[
-('hook', "<div class='k'>MY WORKOUT TODAY</div><h1>Sunday<br>at home.</h1><p class='sub'>20 minutes, one band.<br>The 3 moves I do <span class='a'>↓</span></p>"),
- ('intro', '<h2>Living<br>room.</h2><p>No gym on Sundays.<br>Just a mat, a band<br>and a podcast.</p>'),
+('hook', "<div class='k'>MY WORKOUT TODAY</div><h1>Rest day<br>at home.</h1><p class='sub'>20 minutes, one band.<br>The 3 moves I do <span class='a'>↓</span></p>"),
+ ('intro', '<h2>Living<br>room.</h2><p>No gym today.<br>Just a mat, a band<br>and a podcast.</p>'),
  ('s1', "<div class='n'>01</div><h2>Banded<br>bridges.</h2><p>Band above my knees.<br>A pause at the top<br>of every rep.</p>"),
  ('s2', "<div class='n'>02</div><h2>Band pull-<br>aparts.</h2><p>Arms straight, squeeze<br>my shoulder blades.<br>Feels great after a week<br>at my desk.</p>"),
  ('s3', "<div class='n'>03</div><h2>Slow<br>squats.</h2><p>Bodyweight only.<br>Three seconds down,<br>every single rep.</p>"),
  ('turn', "<h2>Small<br>is <span class='a'>fine.</span></h2><p>It's not a hard session.<br>It just keeps me<br>in the habit.</p>"),
- ('end', "<h1 class='e'>Easy<br><span class='a'>Sunday.</span></h1><p class='sub'>Follow @theconsistentrep</p>"),
+ ('end', "<h1 class='e'>Easy<br><span class='a'>rest day.</span></h1><p class='sub'>Follow @theconsistentrep</p>"),
 ]
 CSS=f"""*{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:1080px;height:1920px;background:{BG};color:{CREAM};font-family:Poppins;overflow:hidden;position:relative}}
