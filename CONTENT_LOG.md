@@ -64,7 +64,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-05 | Reel (35s text) | Saturday push: the 3 moves I start my weekend with — 14:30, moved to 20:15 (late approval) | posts/2026-12-05-saturday-push | published 2026-12-05 20:15 (media 18107076185527398) |
 | 2026-12-05 | Carousel (6) | Reminders for December — 18:00, moved to 22:45 (late approval) | posts/2026-12-05-december-reminders | published 2026-12-05 22:45 (media 17931542079431825) |
 | 2026-12-06 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-05 session) | posts/2026-12-05-new-here | published 2026-12-06 21:00 (media 18105112742653720) |
-| 2026-12-07 | Reel (35s text) | A pace I can keep — 11:30 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-a-pace-i-can-keep | approved |
+| 2026-12-07 | Reel (35s text) | A pace I can keep — 11:30 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-a-pace-i-can-keep | published 2026-12-07 11:30 (media 18018942386990277) |
 | 2026-12-07 | Carousel (6) | Why I dropped the weight — 14:30 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-dropped-the-weight | approved |
 | 2026-12-07 | Reel (35s text) | Rest day at home: the 3 moves I do with one band (was Sunday at home) — 18:00 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-sunday-at-home | approved |
 | 2026-12-07 | Carousel (6) | What strong means to me — 21:00 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-what-strong-means | approved |
