@@ -60,7 +60,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-04 | Carousel (6) | Notes to day-one me — 18:00 | posts/2026-12-04-notes-to-day-one-me | published 2026-12-04 18:01 (media 18137842294832043) |
 | 2026-12-04 | Reel (35s text) | One move forever (comment CTA) — 21:00 | posts/2026-12-04-one-move-forever | published 2026-12-04 21:01 (media 18121455164084985) |
 | 2026-12-05 | Reel (35s text) | The regulars who taught me consistency — 08:00, moved to 15:10 (late approval) | posts/2026-12-05-the-regulars | published 2026-12-05 15:10 (media 18130407475893097) |
-| 2026-12-07 | Carousel (6) | What I got wrong about cardio — 08:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-06 session) | posts/2026-12-05-cardio-lessons | approved |
+| 2026-12-07 | Carousel (6) | What I got wrong about cardio — 08:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-06 session) | posts/2026-12-05-cardio-lessons | published 2026-12-07 10:17 (media 18155073352546779) |
 | 2026-12-05 | Reel (35s text) | Saturday push: the 3 moves I start my weekend with — 14:30, moved to 20:15 (late approval) | posts/2026-12-05-saturday-push | published 2026-12-05 20:15 (media 18107076185527398) |
 | 2026-12-05 | Carousel (6) | Reminders for December — 18:00, moved to 22:45 (late approval) | posts/2026-12-05-december-reminders | published 2026-12-05 22:45 (media 17931542079431825) |
 | 2026-12-06 | Reel (35s text) | New here? What this page is (follow CTA) — 21:00 (moved from 2026-12-05; publish already scheduled from the 2026-12-05 session) | posts/2026-12-05-new-here | published 2026-12-06 21:00 (media 18105112742653720) |
