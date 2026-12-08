@@ -70,6 +70,6 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-07 | Carousel (6) | What strong means to me — 21:00 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-what-strong-means | published 2026-12-07 21:00 (media 17926310400288720) |
 | 2026-12-08 | Reel (35s text) | I train around my job — 08:00, moved to 10:53 (late approval) | posts/2026-12-08-around-my-job | published 2026-12-08 10:53 (media 18060153359813194) |
 | 2026-12-08 | Carousel (6) | I started timing my rest — 11:30, moved to 13:25 | posts/2026-12-08-timing-my-rest | published 2026-12-08 13:26 (media 18086762954368796) |
-| 2026-12-08 | Reel (35s text) | Tuesday, one side at a time: the 3 single-leg moves I use — 14:30, moved to 15:55 | posts/2026-12-08-tuesday-single-leg | approved |
+| 2026-12-08 | Reel (35s text) | Tuesday, one side at a time: the 3 single-leg moves I use — 14:30, moved to 15:55 | posts/2026-12-08-tuesday-single-leg | published 2026-12-08 15:56 (media 18125321104981108) |
 | 2026-12-08 | Carousel (6) | 4 lines for a long day — 18:00, moved to 18:25 | posts/2026-12-08-lines-for-a-long-day | approved |
 | 2026-12-08 | Reel (35s text) | Morning or evening? (comment CTA) — 21:00 | posts/2026-12-08-morning-or-evening | approved |
