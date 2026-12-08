@@ -68,8 +68,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-07 | Carousel (6) | Why I dropped the weight — 14:30 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-dropped-the-weight | published 2026-12-07 14:31 (media 17960948793317327) |
 | 2026-12-07 | Reel (35s text) | Rest day at home: the 3 moves I do with one band (was Sunday at home) — 18:00 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-sunday-at-home | published 2026-12-07 18:01 (media 18114034292193233) |
 | 2026-12-07 | Carousel (6) | What strong means to me — 21:00 (moved from 2026-12-06; publish already scheduled from the 2026-12-06 session) | posts/2026-12-06-what-strong-means | published 2026-12-07 21:00 (media 17926310400288720) |
-| 2026-12-08 | Reel (35s text) | I train around my job — 08:00 | posts/2026-12-08-around-my-job | draft |
-| 2026-12-08 | Carousel (6) | I started timing my rest — 11:30 | posts/2026-12-08-timing-my-rest | draft |
-| 2026-12-08 | Reel (35s text) | Tuesday, one side at a time: the 3 single-leg moves I use — 14:30 | posts/2026-12-08-tuesday-single-leg | draft |
-| 2026-12-08 | Carousel (6) | 4 lines for a long day — 18:00 | posts/2026-12-08-lines-for-a-long-day | draft |
-| 2026-12-08 | Reel (35s text) | Morning or evening? (comment CTA) — 21:00 | posts/2026-12-08-morning-or-evening | draft |
+| 2026-12-08 | Reel (35s text) | I train around my job — 08:00 | posts/2026-12-08-around-my-job | approved |
+| 2026-12-08 | Carousel (6) | I started timing my rest — 11:30 | posts/2026-12-08-timing-my-rest | approved |
+| 2026-12-08 | Reel (35s text) | Tuesday, one side at a time: the 3 single-leg moves I use — 14:30 | posts/2026-12-08-tuesday-single-leg | approved |
+| 2026-12-08 | Carousel (6) | 4 lines for a long day — 18:00 | posts/2026-12-08-lines-for-a-long-day | approved |
+| 2026-12-08 | Reel (35s text) | Morning or evening? (comment CTA) — 21:00 | posts/2026-12-08-morning-or-evening | approved |
