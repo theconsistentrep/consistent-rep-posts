@@ -73,7 +73,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-08 | Reel (35s text) | Tuesday, one side at a time: the 3 single-leg moves I use — 14:30, moved to 15:55 | posts/2026-12-08-tuesday-single-leg | published 2026-12-08 15:56 (media 18125321104981108) |
 | 2026-12-08 | Carousel (6) | 4 lines for a long day — 18:00, moved to 18:25 | posts/2026-12-08-lines-for-a-long-day | published 2026-12-08 18:26 (media 18088055378552027) |
 | 2026-12-08 | Reel (35s text) | Morning or evening? (comment CTA) — 21:00 | posts/2026-12-08-morning-or-evening | published 2026-12-08 21:01 (media 18027277841707858) |
-| 2026-12-09 | Reel (35s text) | I don't train to fix my body — 08:00 | posts/2026-12-09-not-a-project | approved |
+| 2026-12-09 | Reel (35s text) | I don't train to fix my body — 08:00, moved to 08:28 (late approval) | posts/2026-12-09-not-a-project | published 2026-12-09 08:28 (media 17919975192497362) |
 | 2026-12-09 | Carousel (6) | When my lifts stopped moving — 11:30 | posts/2026-12-09-when-lifts-stalled | approved |
 | 2026-12-09 | Reel (35s text) | Wednesday upper body: the 3 moves I'm working on — 14:30 | posts/2026-12-09-wednesday-upper | approved |
 | 2026-12-09 | Carousel (6) | Training through the holidays — 18:00 | posts/2026-12-09-holiday-training | approved |
