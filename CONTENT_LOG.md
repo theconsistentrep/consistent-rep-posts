@@ -77,4 +77,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-09 | Carousel (6) | When my lifts stopped moving — 11:30 | posts/2026-12-09-when-lifts-stalled | published 2026-12-09 11:31 (media 17970533523207126) |
 | 2026-12-09 | Reel (35s text) | Wednesday upper body: the 3 moves I'm working on — 14:30 | posts/2026-12-09-wednesday-upper | published 2026-12-09 14:31 (media 18083054126737633) |
 | 2026-12-09 | Carousel (6) | Training through the holidays — 18:00 | posts/2026-12-09-holiday-training | published 2026-12-09 18:01 (media 18085488854439714) |
-| 2026-12-09 | Reel (35s text) | What made you start? (comment CTA) — 21:00 | posts/2026-12-09-your-why | approved |
+| 2026-12-09 | Reel (35s text) | What made you start? (comment CTA) — 21:00 | posts/2026-12-09-your-why | published 2026-12-09 21:01 (media 17878993494593878) |
