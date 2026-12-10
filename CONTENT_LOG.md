@@ -78,3 +78,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-09 | Reel (35s text) | Wednesday upper body: the 3 moves I'm working on — 14:30 | posts/2026-12-09-wednesday-upper | published 2026-12-09 14:31 (media 18083054126737633) |
 | 2026-12-09 | Carousel (6) | Training through the holidays — 18:00 | posts/2026-12-09-holiday-training | published 2026-12-09 18:01 (media 18085488854439714) |
 | 2026-12-09 | Reel (35s text) | What made you start? (comment CTA) — 21:00 | posts/2026-12-09-your-why | published 2026-12-09 21:01 (media 17878993494593878) |
+| 2026-12-10 | Reel (35s text) | I stopped sharing my goals — 08:00 | posts/2026-12-10-quiet-goals | draft |
+| 2026-12-10 | Carousel (6) | I thought machines were cheating — 11:30 | posts/2026-12-10-machines | draft |
+| 2026-12-10 | Reel (35s text) | Thursday legs: quads, the 3 moves I use — 14:30 | posts/2026-12-10-thursday-quads | draft |
+| 2026-12-10 | Carousel (6) | My normal week, honestly — 18:00 | posts/2026-12-10-normal-week | draft |
+| 2026-12-10 | Reel (35s text) | Last set: which song? (comment CTA) — 21:00 | posts/2026-12-10-last-set-song | draft |
