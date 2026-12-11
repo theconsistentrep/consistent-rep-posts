@@ -85,6 +85,6 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-10 | Reel (35s text) | Last set: which song? (comment CTA) — 21:00 | posts/2026-12-10-last-set-song | published 2026-12-10 21:00 (media 18121396454116563) |
 | 2026-12-11 | Reel (35s text) | I stopped arguing with myself — 08:00, moved to 09:22 (late approval) | posts/2026-12-11-stopped-arguing | published 2026-12-11 09:22 (media 18105945239161524) |
 | 2026-12-11 | Carousel (6) | I cut my exercises in half — 11:30, moved to 11:53 | posts/2026-12-11-fewer-exercises | published 2026-12-11 11:53 (media 17978164485190448) |
-| 2026-12-11 | Reel (35s text) | Friday glutes: the 3 moves for round two — 14:30 | posts/2026-12-11-friday-glutes | approved |
+| 2026-12-11 | Reel (35s text) | Friday glutes: the 3 moves for round two — 14:30 | posts/2026-12-11-friday-glutes | published 2026-12-11 14:31 (media 18343127776263792) |
 | 2026-12-11 | Carousel (6) | 4 lines I keep on my phone — 18:00 | posts/2026-12-11-lines-on-my-phone | approved |
 | 2026-12-11 | Reel (35s text) | One thing you're proud of this week (comment CTA) — 21:00 | posts/2026-12-11-proud-this-week | approved |
