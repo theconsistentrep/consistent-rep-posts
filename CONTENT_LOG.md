@@ -87,4 +87,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-11 | Carousel (6) | I cut my exercises in half — 11:30, moved to 11:53 | posts/2026-12-11-fewer-exercises | published 2026-12-11 11:53 (media 17978164485190448) |
 | 2026-12-11 | Reel (35s text) | Friday glutes: the 3 moves for round two — 14:30 | posts/2026-12-11-friday-glutes | published 2026-12-11 14:31 (media 18343127776263792) |
 | 2026-12-11 | Carousel (6) | 4 lines I keep on my phone — 18:00 | posts/2026-12-11-lines-on-my-phone | published 2026-12-11 18:01 (media 18155592835553624) |
-| 2026-12-11 | Reel (35s text) | One thing you're proud of this week (comment CTA) — 21:00 | posts/2026-12-11-proud-this-week | approved |
+| 2026-12-11 | Reel (35s text) | One thing you're proud of this week (comment CTA) — 21:00 | posts/2026-12-11-proud-this-week | published 2026-12-11 21:01 (media 18026880473926534) |
