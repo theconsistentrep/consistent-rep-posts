@@ -88,3 +88,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-11 | Reel (35s text) | Friday glutes: the 3 moves for round two — 14:30 | posts/2026-12-11-friday-glutes | published 2026-12-11 14:31 (media 18343127776263792) |
 | 2026-12-11 | Carousel (6) | 4 lines I keep on my phone — 18:00 | posts/2026-12-11-lines-on-my-phone | published 2026-12-11 18:01 (media 18155592835553624) |
 | 2026-12-11 | Reel (35s text) | One thing you're proud of this week (comment CTA) — 21:00 | posts/2026-12-11-proud-this-week | published 2026-12-11 21:01 (media 18026880473926534) |
+| 2026-12-12 | Reel (35s text) | Nobody claps for session 100 — 08:00 | posts/2026-12-12-nobody-claps | draft |
+| 2026-12-12 | Carousel (6) | I used to skip what I was bad at — 11:30 | posts/2026-12-12-skipped-what-i-was-bad-at | draft |
+| 2026-12-12 | Reel (35s text) | Saturday outside: the 3 moves I do in the park — 14:30 | posts/2026-12-12-saturday-outside | draft |
+| 2026-12-12 | Carousel (6) | What consistency actually costs me — 18:00 | posts/2026-12-12-what-consistency-costs | draft |
+| 2026-12-12 | Reel (35s text) | How long have you been at it? (comment CTA) — 21:00 | posts/2026-12-12-how-long-at-it | draft |
