@@ -93,8 +93,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-12 | Reel (35s text) | Saturday outside: the 3 moves I do in the park — 14:30 | posts/2026-12-12-saturday-outside | draft |
 | 2026-12-12 | Carousel (6) | What consistency actually costs me — 18:00 | posts/2026-12-12-what-consistency-costs | draft |
 | 2026-12-12 | Reel (35s text) | How long have you been at it? (comment CTA) — 21:00 | posts/2026-12-12-how-long-at-it | draft |
-| 2026-12-13 | Reel (35s text) | I stopped calling myself lazy — 08:00 | posts/2026-12-13-stopped-calling-myself-lazy | approved |
-| 2026-12-13 | Carousel (6) | What training alone taught me — 11:30 | posts/2026-12-13-training-alone | approved |
-| 2026-12-13 | Reel (35s text) | Sunday at home: the 3 kettlebell moves I do — 14:30 | posts/2026-12-13-sunday-kettlebell | approved |
-| 2026-12-13 | Carousel (6) | My training has seasons — 18:00 | posts/2026-12-13-training-seasons | approved |
-| 2026-12-13 | Reel (35s text) | The move I love to hate (comment CTA) — 21:00 | posts/2026-12-13-love-to-hate | approved |
+| 2026-12-13 | Reel (35s text) | I stopped calling myself lazy — 08:00, moved to 11:02 (late approval) | posts/2026-12-13-stopped-calling-myself-lazy | published 2026-12-13 11:02 (media 17970756911981748) |
+| 2026-12-13 | Carousel (6) | What training alone taught me — 11:30, moved to 13:31 (late approval) | posts/2026-12-13-training-alone | approved |
+| 2026-12-13 | Reel (35s text) | Sunday at home: the 3 kettlebell moves I do — 14:30, moved to 16:01 (late approval) | posts/2026-12-13-sunday-kettlebell | approved |
+| 2026-12-13 | Carousel (6) | My training has seasons — 18:00, moved to 18:31 (late approval) | posts/2026-12-13-training-seasons | approved |
+| 2026-12-13 | Reel (35s text) | The move I love to hate (comment CTA) — 21:00, moved to 21:01 (spacing) | posts/2026-12-13-love-to-hate | approved |
