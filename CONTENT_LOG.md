@@ -97,4 +97,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-13 | Carousel (6) | What training alone taught me — 11:30, moved to 13:32 (late approval) | posts/2026-12-13-training-alone | published 2026-12-13 13:33 (media 18383484841245345) |
 | 2026-12-13 | Reel (35s text) | Sunday at home: the 3 kettlebell moves I do — 14:30, moved to 16:02 (late approval) | posts/2026-12-13-sunday-kettlebell | published 2026-12-13 16:03 (media 18124519061603430) |
 | 2026-12-13 | Carousel (6) | My training has seasons — 18:00, moved to 18:32 (late approval) | posts/2026-12-13-training-seasons | published 2026-12-13 18:33 (media 17958657684301154) |
-| 2026-12-13 | Reel (35s text) | The move I love to hate (comment CTA) — 21:00, moved to 21:02 (spacing) | posts/2026-12-13-love-to-hate | approved |
+| 2026-12-13 | Reel (35s text) | The move I love to hate (comment CTA) — 21:00, moved to 21:02 (spacing) | posts/2026-12-13-love-to-hate | published 2026-12-13 21:03 (media 18661944454063752) |
