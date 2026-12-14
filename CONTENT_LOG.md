@@ -101,5 +101,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-14 | Reel (35s text) | I gave it a year — 08:00, moved to 09:44 (late approval) | posts/2026-12-14-gave-it-a-year | published 2026-12-14 09:44 (media 17964856578270475) |
 | 2026-12-14 | Carousel (6) | I thought everyone was watching — 11:30, moved to 12:15 (late approval) | posts/2026-12-14-everyone-watching | published 2026-12-14 12:15 (media 18112809413631331) |
 | 2026-12-14 | Reel (35s text) | Monday finisher: 10 minutes, 3 moves — 14:30, moved to 14:45 (spacing) | posts/2026-12-14-monday-finisher | published 2026-12-14 14:45 (media 18165045229563068) |
-| 2026-12-14 | Carousel (6) | 4 lines I'm taking into next year — 18:00 | posts/2026-12-14-lines-for-next-year | approved |
+| 2026-12-14 | Carousel (6) | 4 lines I'm taking into next year — 18:00 | posts/2026-12-14-lines-for-next-year | published 2026-12-14 18:00 (media 17879588409593714) |
 | 2026-12-14 | Reel (35s text) | Gym, home or outside? (comment CTA) — 21:00 | posts/2026-12-14-where-do-you-train | approved |
