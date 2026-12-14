@@ -98,3 +98,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-13 | Reel (35s text) | Sunday at home: the 3 kettlebell moves I do — 14:30, moved to 16:02 (late approval) | posts/2026-12-13-sunday-kettlebell | published 2026-12-13 16:03 (media 18124519061603430) |
 | 2026-12-13 | Carousel (6) | My training has seasons — 18:00, moved to 18:32 (late approval) | posts/2026-12-13-training-seasons | published 2026-12-13 18:33 (media 17958657684301154) |
 | 2026-12-13 | Reel (35s text) | The move I love to hate (comment CTA) — 21:00, moved to 21:02 (spacing) | posts/2026-12-13-love-to-hate | published 2026-12-13 21:03 (media 18661944454063752) |
+| 2026-12-14 | Reel (35s text) | I gave it a year — 08:00 | posts/2026-12-14-gave-it-a-year | draft |
+| 2026-12-14 | Carousel (6) | I thought everyone was watching — 11:30 | posts/2026-12-14-everyone-watching | draft |
+| 2026-12-14 | Reel (35s text) | Monday finisher: 10 minutes, 3 moves — 14:30 | posts/2026-12-14-monday-finisher | draft |
+| 2026-12-14 | Carousel (6) | 4 lines I'm taking into next year — 18:00 | posts/2026-12-14-lines-for-next-year | draft |
+| 2026-12-14 | Reel (35s text) | Gym, home or outside? (comment CTA) — 21:00 | posts/2026-12-14-where-do-you-train | draft |
