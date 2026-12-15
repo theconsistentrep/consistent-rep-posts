@@ -103,8 +103,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-14 | Reel (35s text) | Monday finisher: 10 minutes, 3 moves — 14:30, moved to 14:45 (spacing) | posts/2026-12-14-monday-finisher | published 2026-12-14 14:45 (media 18165045229563068) |
 | 2026-12-14 | Carousel (6) | 4 lines I'm taking into next year — 18:00 | posts/2026-12-14-lines-for-next-year | published 2026-12-14 18:00 (media 17879588409593714) |
 | 2026-12-14 | Reel (35s text) | Gym, home or outside? (comment CTA) — 21:00 | posts/2026-12-14-where-do-you-train | published 2026-12-14 21:00 (media 18092864555297928) |
-| 2026-12-15 | Reel (35s text) | My hardest rep is the front door — 08:00 | posts/2026-12-15-front-door | draft |
-| 2026-12-15 | Carousel (6) | I graded my workouts by sweat — 11:30 | posts/2026-12-15-sweat-isnt-the-score | draft |
-| 2026-12-15 | Reel (35s text) | Tuesday full body: six moves, three pairs — 14:30 | posts/2026-12-15-tuesday-pairs | draft |
-| 2026-12-15 | Carousel (6) | 4 lines for when I miss the old me — 18:00 | posts/2026-12-15-comparing-to-old-me | draft |
-| 2026-12-15 | Reel (35s text) | You, between sets? (comment CTA) — 21:00 | posts/2026-12-15-between-sets | draft |
+| 2026-12-15 | Reel (35s text) | My hardest rep is the front door — 08:00 | posts/2026-12-15-front-door | approved |
+| 2026-12-15 | Carousel (6) | I graded my workouts by sweat — 11:30 | posts/2026-12-15-sweat-isnt-the-score | approved |
+| 2026-12-15 | Reel (35s text) | Tuesday full body: six moves, three pairs — 14:30 | posts/2026-12-15-tuesday-pairs | approved |
+| 2026-12-15 | Carousel (6) | 4 lines for when I miss the old me — 18:00 | posts/2026-12-15-comparing-to-old-me | approved |
+| 2026-12-15 | Reel (35s text) | You, between sets? (comment CTA) — 21:00 | posts/2026-12-15-between-sets | approved |
