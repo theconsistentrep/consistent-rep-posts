@@ -111,5 +111,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-16 | Reel (35s text) | I stopped saying sorry for my gym time — 08:00 | posts/2026-12-16-stopped-saying-sorry | published 2026-12-16 08:01 (media 18152789743578009) |
 | 2026-12-16 | Carousel (6) | I was too proud to ask for help — 11:30 | posts/2026-12-16-asking-for-help | published 2026-12-16 11:31 (media 18116882660616876) |
 | 2026-12-16 | Reel (35s text) | Wednesday upper body: one cable machine, 3 moves — 14:30 | posts/2026-12-16-wednesday-cables | published 2026-12-16 14:31 (media 17912436732672221) |
-| 2026-12-16 | Carousel (6) | 4 lines for when plans change — 18:00 | posts/2026-12-16-when-plans-change | approved |
+| 2026-12-16 | Carousel (6) | 4 lines for when plans change — 18:00 | posts/2026-12-16-when-plans-change | published 2026-12-16 18:01 (media 18081600560754785) |
 | 2026-12-16 | Reel (35s text) | What's in your gym bag? (comment CTA) — 21:00 | posts/2026-12-16-gym-bag | approved |
