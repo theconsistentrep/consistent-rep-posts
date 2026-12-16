@@ -108,8 +108,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-15 | Reel (35s text) | Tuesday full body: six moves, three pairs — 14:30 | posts/2026-12-15-tuesday-pairs | published 2026-12-15 14:31 (media 17970401577273835) |
 | 2026-12-15 | Carousel (6) | 4 lines for when I miss the old me — 18:00 | posts/2026-12-15-comparing-to-old-me | published 2026-12-15 18:01 (media 18093655733280989) |
 | 2026-12-15 | Reel (35s text) | You, between sets? (comment CTA) — 21:00 | posts/2026-12-15-between-sets | published 2026-12-15 21:01 (media 18032772620699189) |
-| 2026-12-16 | Reel (35s text) | I stopped saying sorry for my gym time — 08:00 | posts/2026-12-16-stopped-saying-sorry | draft |
-| 2026-12-16 | Carousel (6) | I was too proud to ask for help — 11:30 | posts/2026-12-16-asking-for-help | draft |
-| 2026-12-16 | Reel (35s text) | Wednesday upper body: one cable machine, 3 moves — 14:30 | posts/2026-12-16-wednesday-cables | draft |
-| 2026-12-16 | Carousel (6) | 4 lines for when plans change — 18:00 | posts/2026-12-16-when-plans-change | draft |
-| 2026-12-16 | Reel (35s text) | What's in your gym bag? (comment CTA) — 21:00 | posts/2026-12-16-gym-bag | draft |
+| 2026-12-16 | Reel (35s text) | I stopped saying sorry for my gym time — 08:00 | posts/2026-12-16-stopped-saying-sorry | approved |
+| 2026-12-16 | Carousel (6) | I was too proud to ask for help — 11:30 | posts/2026-12-16-asking-for-help | approved |
+| 2026-12-16 | Reel (35s text) | Wednesday upper body: one cable machine, 3 moves — 14:30 | posts/2026-12-16-wednesday-cables | approved |
+| 2026-12-16 | Carousel (6) | 4 lines for when plans change — 18:00 | posts/2026-12-16-when-plans-change | approved |
+| 2026-12-16 | Reel (35s text) | What's in your gym bag? (comment CTA) — 21:00 | posts/2026-12-16-gym-bag | approved |
