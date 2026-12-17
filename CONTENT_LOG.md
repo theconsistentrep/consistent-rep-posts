@@ -116,5 +116,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-17 | Reel (35s text) | I used to be all or nothing — 08:00, moved to 08:12 (late approval) | posts/2026-12-17-all-or-nothing | published 2026-12-17 08:12 (media 17948274300386250) |
 | 2026-12-17 | Carousel (6) | I rushed every single rep — 11:30 | posts/2026-12-17-rushed-my-reps | published 2026-12-17 11:31 (media 18019657721993025) |
 | 2026-12-17 | Reel (35s text) | Thursday full body: one pair of dumbbells, 3 moves — 14:30 | posts/2026-12-17-thursday-one-pair | published 2026-12-17 14:31 (media 18124285291958877) |
-| 2026-12-17 | Carousel (6) | 4 lines before a heavy set — 18:00 | posts/2026-12-17-before-a-heavy-set | approved |
+| 2026-12-17 | Carousel (6) | 4 lines before a heavy set — 18:00 | posts/2026-12-17-before-a-heavy-set | published 2026-12-17 18:01 (media 18129918235698996) |
 | 2026-12-17 | Reel (35s text) | A gym person? Since when? (comment CTA) — 21:00 | posts/2026-12-17-gym-person | approved |
