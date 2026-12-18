@@ -122,4 +122,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-18 | Carousel (6) | I copied everyone's workouts — 11:30, moved to 11:45 (spacing) | posts/2026-12-18-copied-workouts | published 2026-12-18 11:46 (media 18117175426895359) |
 | 2026-12-18 | Reel (35s text) | Friday full body: one bench, 3 moves — 14:30 | posts/2026-12-18-friday-one-bench | published 2026-12-18 14:31 (media 17949410613381162) |
 | 2026-12-18 | Carousel (6) | 4 lines for the weekend — 18:00 | posts/2026-12-18-lines-for-the-weekend | published 2026-12-18 18:01 (media 17969862585212911) |
-| 2026-12-18 | Reel (35s text) | Your gym in one word? (comment CTA) — 21:00 | posts/2026-12-18-gym-in-one-word | approved |
+| 2026-12-18 | Reel (35s text) | Your gym in one word? (comment CTA) — 21:00 | posts/2026-12-18-gym-in-one-word | published 2026-12-18 21:01 (media 18025770656735162) |
