@@ -119,7 +119,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-17 | Carousel (6) | 4 lines before a heavy set — 18:00 | posts/2026-12-17-before-a-heavy-set | published 2026-12-17 18:01 (media 18129918235698996) |
 | 2026-12-17 | Reel (35s text) | A gym person? Since when? (comment CTA) — 21:00 | posts/2026-12-17-gym-person | published 2026-12-17 21:01 (media 18125317769069299) |
 | 2026-12-18 | Reel (35s text) | I put the gym in my calendar — 08:00, moved to 09:15 (late approval) | posts/2026-12-18-booked-like-meetings | published 2026-12-18 09:15 (media 18086616704539485) |
-| 2026-12-18 | Carousel (6) | I copied everyone's workouts — 11:30, moved to 11:45 (spacing) | posts/2026-12-18-copied-workouts | approved |
+| 2026-12-18 | Carousel (6) | I copied everyone's workouts — 11:30, moved to 11:45 (spacing) | posts/2026-12-18-copied-workouts | published 2026-12-18 11:46 (media 18117175426895359) |
 | 2026-12-18 | Reel (35s text) | Friday full body: one bench, 3 moves — 14:30 | posts/2026-12-18-friday-one-bench | approved |
 | 2026-12-18 | Carousel (6) | 4 lines for the weekend — 18:00 | posts/2026-12-18-lines-for-the-weekend | approved |
 | 2026-12-18 | Reel (35s text) | Your gym in one word? (comment CTA) — 21:00 | posts/2026-12-18-gym-in-one-word | approved |
