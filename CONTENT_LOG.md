@@ -123,8 +123,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-18 | Reel (35s text) | Friday full body: one bench, 3 moves — 14:30 | posts/2026-12-18-friday-one-bench | published 2026-12-18 14:31 (media 17949410613381162) |
 | 2026-12-18 | Carousel (6) | 4 lines for the weekend — 18:00 | posts/2026-12-18-lines-for-the-weekend | published 2026-12-18 18:01 (media 17969862585212911) |
 | 2026-12-18 | Reel (35s text) | Your gym in one word? (comment CTA) — 21:00 | posts/2026-12-18-gym-in-one-word | published 2026-12-18 21:01 (media 18025770656735162) |
-| 2026-12-19 | Reel (35s text) | I made it boring on purpose — 08:00 | posts/2026-12-19-boring-on-purpose | draft |
-| 2026-12-19 | Carousel (6) | I only trained my front side — 11:30 | posts/2026-12-19-trained-the-mirror | draft |
-| 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30 | posts/2026-12-19-saturday-one-barbell | draft |
-| 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00 | posts/2026-12-19-lines-for-christmas-week | draft |
-| 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | draft |
+| 2026-12-19 | Reel (35s text) | I made it boring on purpose — 08:00 | posts/2026-12-19-boring-on-purpose | approved |
+| 2026-12-19 | Carousel (6) | I only trained my front side — 11:30 | posts/2026-12-19-trained-the-mirror | approved |
+| 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30 | posts/2026-12-19-saturday-one-barbell | approved |
+| 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00 | posts/2026-12-19-lines-for-christmas-week | approved |
+| 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | approved |
