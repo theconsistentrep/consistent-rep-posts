@@ -127,4 +127,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-19 | Carousel (6) | I only trained my front side — 11:30, moved to 13:05 (spacing) | posts/2026-12-19-trained-the-mirror | published 2026-12-19 13:06 (media 18063814472592449) |
 | 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-19-saturday-one-barbell | published 2026-12-19 15:36 (media 17920521714509272) |
 | 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00, moved to 18:05 (spacing) | posts/2026-12-19-lines-for-christmas-week | published 2026-12-19 18:06 (media 18358659478269115) |
-| 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | approved |
+| 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | published 2026-12-19 21:02 (media 18349855858260963) |
