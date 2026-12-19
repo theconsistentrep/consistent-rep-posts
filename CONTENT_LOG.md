@@ -125,6 +125,6 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-18 | Reel (35s text) | Your gym in one word? (comment CTA) — 21:00 | posts/2026-12-18-gym-in-one-word | published 2026-12-18 21:01 (media 18025770656735162) |
 | 2026-12-19 | Reel (35s text) | I made it boring on purpose — 08:00, moved to 10:35 (late approval) | posts/2026-12-19-boring-on-purpose | published 2026-12-19 10:35 (media 17918039112660057) |
 | 2026-12-19 | Carousel (6) | I only trained my front side — 11:30, moved to 13:05 (spacing) | posts/2026-12-19-trained-the-mirror | published 2026-12-19 13:06 (media 18063814472592449) |
-| 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-19-saturday-one-barbell | approved |
+| 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-19-saturday-one-barbell | published 2026-12-19 15:36 (media 17920521714509272) |
 | 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00, moved to 18:05 (spacing) | posts/2026-12-19-lines-for-christmas-week | approved |
 | 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | approved |
