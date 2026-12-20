@@ -129,7 +129,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00, moved to 18:05 (spacing) | posts/2026-12-19-lines-for-christmas-week | published 2026-12-19 18:06 (media 18358659478269115) |
 | 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | published 2026-12-19 21:02 (media 18349855858260963) |
 | 2026-12-20 | Reel (35s text) | I stopped starting over — 08:00 | posts/2026-12-20-stopped-starting-over | published 2026-12-20 08:01 (media 17922655509495474) |
-| 2026-12-20 | Carousel (6) | I avoided the free weights — 11:30 | posts/2026-12-20-avoided-free-weights | approved |
+| 2026-12-20 | Carousel (6) | I avoided the free weights — 11:30 | posts/2026-12-20-avoided-free-weights | published 2026-12-20 11:31 (media 18382452796212117) |
 | 2026-12-20 | Reel (35s text) | Sunday short session: 3 machines — 14:30 | posts/2026-12-20-sunday-three-machines | approved |
 | 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | approved |
 | 2026-12-20 | Reel (35s text) | Your hardest day to show up? (comment CTA) — 21:00 | posts/2026-12-20-hardest-day | approved |
