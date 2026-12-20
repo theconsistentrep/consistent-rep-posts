@@ -128,8 +128,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-19 | Reel (35s text) | Saturday lower body: one barbell, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-19-saturday-one-barbell | published 2026-12-19 15:36 (media 17920521714509272) |
 | 2026-12-19 | Carousel (6) | 4 lines for Christmas week — 18:00, moved to 18:05 (spacing) | posts/2026-12-19-lines-for-christmas-week | published 2026-12-19 18:06 (media 18358659478269115) |
 | 2026-12-19 | Reel (35s text) | Best gym advice you ever got? (comment CTA) — 21:00 | posts/2026-12-19-best-gym-advice | published 2026-12-19 21:02 (media 18349855858260963) |
-| 2026-12-20 | Reel (35s text) | I stopped starting over — 08:00 | posts/2026-12-20-stopped-starting-over | draft |
-| 2026-12-20 | Carousel (6) | I avoided the free weights — 11:30 | posts/2026-12-20-avoided-free-weights | draft |
-| 2026-12-20 | Reel (35s text) | Sunday short session: 3 machines — 14:30 | posts/2026-12-20-sunday-three-machines | draft |
-| 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | draft |
-| 2026-12-20 | Reel (35s text) | Your hardest day to show up? (comment CTA) — 21:00 | posts/2026-12-20-hardest-day | draft |
+| 2026-12-20 | Reel (35s text) | I stopped starting over — 08:00 | posts/2026-12-20-stopped-starting-over | approved |
+| 2026-12-20 | Carousel (6) | I avoided the free weights — 11:30 | posts/2026-12-20-avoided-free-weights | approved |
+| 2026-12-20 | Reel (35s text) | Sunday short session: 3 machines — 14:30 | posts/2026-12-20-sunday-three-machines | approved |
+| 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | approved |
+| 2026-12-20 | Reel (35s text) | Your hardest day to show up? (comment CTA) — 21:00 | posts/2026-12-20-hardest-day | approved |
