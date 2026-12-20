@@ -131,5 +131,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-20 | Reel (35s text) | I stopped starting over — 08:00 | posts/2026-12-20-stopped-starting-over | published 2026-12-20 08:01 (media 17922655509495474) |
 | 2026-12-20 | Carousel (6) | I avoided the free weights — 11:30 | posts/2026-12-20-avoided-free-weights | published 2026-12-20 11:31 (media 18382452796212117) |
 | 2026-12-20 | Reel (35s text) | Sunday short session: 3 machines — 14:30 | posts/2026-12-20-sunday-three-machines | published 2026-12-20 14:31 (media 18648130648065097) |
-| 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | approved |
+| 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | published 2026-12-20 18:01 (media 18136473868897324) |
 | 2026-12-20 | Reel (35s text) | Your hardest day to show up? (comment CTA) — 21:00 | posts/2026-12-20-hardest-day | approved |
