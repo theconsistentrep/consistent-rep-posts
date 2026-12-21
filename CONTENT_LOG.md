@@ -137,4 +137,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-21 | Carousel (6) | I scrolled between every set — 11:30 | posts/2026-12-21-phone-between-sets | published 2026-12-21 11:31 (media 18059394737812801) |
 | 2026-12-21 | Reel (35s text) | Christmas week Monday: 3 moves — 14:30 | posts/2026-12-21-christmas-week-three-moves | published 2026-12-21 14:31 (media 17915328393598095) |
 | 2026-12-21 | Carousel (6) | 4 lines for the longest night — 18:00 | posts/2026-12-21-lines-longest-night | published 2026-12-21 18:01 (media 18073591229788824) |
-| 2026-12-21 | Reel (35s text) | 11 days left: your one thing? (comment CTA) — 21:00 | posts/2026-12-21-eleven-days-left | approved |
+| 2026-12-21 | Reel (35s text) | 11 days left: your one thing? (comment CTA) — 21:00 | posts/2026-12-21-eleven-days-left | published 2026-12-21 21:01 (media 18148231921719662) |
