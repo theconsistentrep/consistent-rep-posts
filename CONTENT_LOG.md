@@ -134,7 +134,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-20 | Carousel (6) | 4 lines for when I'm tired — 18:00 | posts/2026-12-20-lines-for-tired-days | published 2026-12-20 18:01 (media 18136473868897324) |
 | 2026-12-20 | Reel (35s text) | Your hardest day to show up? (comment CTA) — 21:00 | posts/2026-12-20-hardest-day | published 2026-12-20 21:01 (media 18141773788646513) |
 | 2026-12-21 | Reel (35s text) | My week has a floor — 08:00, moved to 08:55 (late approval) | posts/2026-12-21-a-floor-not-a-goal | published 2026-12-21 08:55 (media 18126121262063569) |
-| 2026-12-21 | Carousel (6) | I scrolled between every set — 11:30 | posts/2026-12-21-phone-between-sets | approved |
+| 2026-12-21 | Carousel (6) | I scrolled between every set — 11:30 | posts/2026-12-21-phone-between-sets | published 2026-12-21 11:31 (media 18059394737812801) |
 | 2026-12-21 | Reel (35s text) | Christmas week Monday: 3 moves — 14:30 | posts/2026-12-21-christmas-week-three-moves | approved |
 | 2026-12-21 | Carousel (6) | 4 lines for the longest night — 18:00 | posts/2026-12-21-lines-longest-night | approved |
 | 2026-12-21 | Reel (35s text) | 11 days left: your one thing? (comment CTA) — 21:00 | posts/2026-12-21-eleven-days-left | approved |
