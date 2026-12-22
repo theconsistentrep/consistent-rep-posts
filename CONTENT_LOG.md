@@ -138,3 +138,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-21 | Reel (35s text) | Christmas week Monday: 3 moves — 14:30 | posts/2026-12-21-christmas-week-three-moves | published 2026-12-21 14:31 (media 17915328393598095) |
 | 2026-12-21 | Carousel (6) | 4 lines for the longest night — 18:00 | posts/2026-12-21-lines-longest-night | published 2026-12-21 18:01 (media 18073591229788824) |
 | 2026-12-21 | Reel (35s text) | 11 days left: your one thing? (comment CTA) — 21:00 | posts/2026-12-21-eleven-days-left | published 2026-12-21 21:01 (media 18148231921719662) |
+| 2026-12-22 | Reel (35s text) | I wasn't born disciplined — 08:00 | posts/2026-12-22-not-born-disciplined | draft |
+| 2026-12-22 | Carousel (6) | I was scared of getting bulky — 11:30 | posts/2026-12-22-scared-of-bulky | draft |
+| 2026-12-22 | Reel (35s text) | Tuesday lower body: one step box, 3 moves — 14:30 | posts/2026-12-22-one-step-box | draft |
+| 2026-12-22 | Carousel (6) | 4 lines for when I feel behind — 18:00 | posts/2026-12-22-lines-feel-behind | draft |
+| 2026-12-22 | Reel (35s text) | Christmas: rest or move? (comment CTA) — 21:00 | posts/2026-12-22-christmas-rest-or-move | draft |
