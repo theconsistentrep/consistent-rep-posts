@@ -143,3 +143,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-22 | Reel (35s text) | Tuesday lower body: one step box, 3 moves — 14:30 | posts/2026-12-22-one-step-box | draft |
 | 2026-12-22 | Carousel (6) | 4 lines for when I feel behind — 18:00 | posts/2026-12-22-lines-feel-behind | draft |
 | 2026-12-22 | Reel (35s text) | Christmas: rest or move? (comment CTA) — 21:00 | posts/2026-12-22-christmas-rest-or-move | draft |
+| 2026-12-23 | Reel (35s text) | Confidence came after — 08:00 | posts/2026-12-23-confidence-came-after | draft |
+| 2026-12-23 | Carousel (6) | I thought the empty bar was embarrassing — 11:30 | posts/2026-12-23-empty-bar | draft |
+| 2026-12-23 | Reel (35s text) | Wednesday before Christmas: two dumbbells, 3 moves — 14:30 | posts/2026-12-23-wednesday-dumbbells-before-christmas | draft |
+| 2026-12-23 | Carousel (6) | 4 lines for a full house — 18:00 | posts/2026-12-23-lines-full-house | draft |
+| 2026-12-23 | Reel (35s text) | Your most consistent month? (comment CTA) — 21:00 | posts/2026-12-23-most-consistent-month | draft |
