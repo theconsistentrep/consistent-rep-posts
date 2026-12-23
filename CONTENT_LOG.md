@@ -147,4 +147,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-23 | Carousel (6) | I thought the empty bar was embarrassing — 11:30, moved to 12:30 (spacing) | posts/2026-12-23-empty-bar | published 2026-12-23 12:31 (media 18018847298824959) |
 | 2026-12-23 | Reel (35s text) | Wednesday before Christmas: two dumbbells, 3 moves — 14:30, moved to 15:00 (spacing) | posts/2026-12-23-wednesday-dumbbells-before-christmas | published 2026-12-23 15:01 (media 18120322025595404) |
 | 2026-12-23 | Carousel (6) | 4 lines for a full house — 18:00 | posts/2026-12-23-lines-full-house | published 2026-12-23 18:01 (media 18143143354641595) |
-| 2026-12-23 | Reel (35s text) | Your most consistent month? (comment CTA) — 21:00 | posts/2026-12-23-most-consistent-month | approved |
+| 2026-12-23 | Reel (35s text) | Your most consistent month? (comment CTA) — 21:00 | posts/2026-12-23-most-consistent-month | published 2026-12-23 21:01 (media 18663628990060795) |
