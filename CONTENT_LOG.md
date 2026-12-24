@@ -148,3 +148,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-23 | Reel (35s text) | Wednesday before Christmas: two dumbbells, 3 moves — 14:30, moved to 15:00 (spacing) | posts/2026-12-23-wednesday-dumbbells-before-christmas | published 2026-12-23 15:01 (media 18120322025595404) |
 | 2026-12-23 | Carousel (6) | 4 lines for a full house — 18:00 | posts/2026-12-23-lines-full-house | published 2026-12-23 18:01 (media 18143143354641595) |
 | 2026-12-23 | Reel (35s text) | Your most consistent month? (comment CTA) — 21:00 | posts/2026-12-23-most-consistent-month | published 2026-12-23 21:01 (media 18663628990060795) |
+| 2026-12-24 | Reel (35s text) | Life never calmed down — 08:00 | posts/2026-12-24-life-never-calmed-down | draft |
+| 2026-12-24 | Carousel (6) | I thought I had to train every day — 11:30 | posts/2026-12-24-train-every-day | draft |
+| 2026-12-24 | Reel (35s text) | Christmas Eve: living room, 3 moves — 14:30 | posts/2026-12-24-christmas-eve-living-room | draft |
+| 2026-12-24 | Carousel (6) | 4 lines for the days in between — 18:00 | posts/2026-12-24-lines-days-in-between | draft |
+| 2026-12-24 | Reel (35s text) | Who got you started? (share/comment CTA) — 21:00 | posts/2026-12-24-who-got-you-started | draft |
