@@ -152,4 +152,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-24 | Carousel (6) | I thought I had to train every day — 11:30, moved to 13:00 (late approval) | posts/2026-12-24-train-every-day | published 2026-12-24 13:01 (media 18467443744125647) |
 | 2026-12-24 | Reel (35s text) | Christmas Eve: living room, 3 moves — 14:30, moved to 15:30 (spacing) | posts/2026-12-24-christmas-eve-living-room | published 2026-12-24 15:30 (media 18225072676360612) |
 | 2026-12-24 | Carousel (6) | 4 lines for the days in between — 18:00 | posts/2026-12-24-lines-days-in-between | published 2026-12-24 18:01 (media 18516690613100589) |
-| 2026-12-24 | Reel (35s text) | Who got you started? (share/comment CTA) — 21:00 | posts/2026-12-24-who-got-you-started | approved |
+| 2026-12-24 | Reel (35s text) | Who got you started? (share/comment CTA) — 21:00 | posts/2026-12-24-who-got-you-started | published 2026-12-24 21:00 (media 18421213504095858) |
