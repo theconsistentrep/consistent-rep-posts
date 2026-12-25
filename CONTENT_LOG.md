@@ -154,7 +154,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-24 | Carousel (6) | 4 lines for the days in between — 18:00 | posts/2026-12-24-lines-days-in-between | published 2026-12-24 18:01 (media 18516690613100589) |
 | 2026-12-24 | Reel (35s text) | Who got you started? (share/comment CTA) — 21:00 | posts/2026-12-24-who-got-you-started | published 2026-12-24 21:00 (media 18421213504095858) |
 | 2026-12-25 | Reel (35s text) | A day off isn't a step back — 08:00, moved to 11:52 (late approval) | posts/2026-12-25-day-off-not-a-step-back | published 2026-12-25 11:52 (media 18616439620071596) |
-| 2026-12-25 | Carousel (6) | I thought I'd started too late — 11:30, moved to 14:23 (late approval) | posts/2026-12-25-started-too-late | approved |
+| 2026-12-25 | Carousel (6) | I thought I'd started too late — 11:30, moved to 14:23 (late approval) | posts/2026-12-25-started-too-late | published 2026-12-25 14:24 (media 18133952315304209) |
 | 2026-12-25 | Reel (35s text) | Christmas Day: 15 minutes, 3 stretches — 14:30, moved to 16:53 (spacing) | posts/2026-12-25-christmas-day-three-stretches | approved |
 | 2026-12-25 | Carousel (6) | 4 lines for Christmas night — 18:00, moved to 19:23 (spacing) | posts/2026-12-25-lines-christmas-night | approved |
 | 2026-12-25 | Reel (35s text) | Best gym moment of 2026? (comment CTA) — 21:00, moved to 21:53 (spacing) | posts/2026-12-25-best-gym-moment | approved |
