@@ -157,4 +157,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-25 | Carousel (6) | I thought I'd started too late — 11:30, moved to 14:23 (late approval) | posts/2026-12-25-started-too-late | published 2026-12-25 14:24 (media 18133952315304209) |
 | 2026-12-25 | Reel (35s text) | Christmas Day: 15 minutes, 3 stretches — 14:30, moved to 16:53 (spacing) | posts/2026-12-25-christmas-day-three-stretches | published 2026-12-25 16:54 (media 17923535211542922) |
 | 2026-12-25 | Carousel (6) | 4 lines for Christmas night — 18:00, moved to 19:23 (spacing) | posts/2026-12-25-lines-christmas-night | published 2026-12-25 19:24 (media 18505928428105139) |
-| 2026-12-25 | Reel (35s text) | Best gym moment of 2026? (comment CTA) — 21:00, moved to 21:53 (spacing) | posts/2026-12-25-best-gym-moment | approved |
+| 2026-12-25 | Reel (35s text) | Best gym moment of 2026? (comment CTA) — 21:00, moved to 21:53 (spacing) | posts/2026-12-25-best-gym-moment | published 2026-12-25 21:54 (media 18318312958305009) |
