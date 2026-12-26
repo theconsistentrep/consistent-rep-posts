@@ -162,4 +162,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-26 | Carousel (6) | I thought I had to love every rep — 11:30, moved to 13:09 (spacing) | posts/2026-12-26-love-every-rep | published 2026-12-26 13:11 (media 18107986478648166) |
 | 2026-12-26 | Reel (35s text) | Saturday after Christmas: back in, 3 moves — 14:30, moved to 15:39 (spacing) | posts/2026-12-26-saturday-back-in | published 2026-12-26 15:40 (media 17902251651412799) |
 | 2026-12-26 | Carousel (6) | 4 lines for a slow Saturday — 18:00, moved to 18:09 (spacing) | posts/2026-12-26-lines-slow-saturday | published 2026-12-26 18:10 (media 18164582596589297) |
-| 2026-12-26 | Reel (35s text) | How many sessions in 2026? (comment CTA) — 21:00 | posts/2026-12-26-sessions-in-2026 | approved |
+| 2026-12-26 | Reel (35s text) | How many sessions in 2026? (comment CTA) — 21:00 | posts/2026-12-26-sessions-in-2026 | published 2026-12-26 21:01 (media 18137004680484253) |
