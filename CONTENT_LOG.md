@@ -158,7 +158,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-25 | Reel (35s text) | Christmas Day: 15 minutes, 3 stretches — 14:30, moved to 16:53 (spacing) | posts/2026-12-25-christmas-day-three-stretches | published 2026-12-25 16:54 (media 17923535211542922) |
 | 2026-12-25 | Carousel (6) | 4 lines for Christmas night — 18:00, moved to 19:23 (spacing) | posts/2026-12-25-lines-christmas-night | published 2026-12-25 19:24 (media 18505928428105139) |
 | 2026-12-25 | Reel (35s text) | Best gym moment of 2026? (comment CTA) — 21:00, moved to 21:53 (spacing) | posts/2026-12-25-best-gym-moment | published 2026-12-25 21:54 (media 18318312958305009) |
-| 2026-12-26 | Reel (35s text) | Back to normal — 08:00, moved to 10:39 (late approval) | posts/2026-12-26-back-to-normal | approved |
+| 2026-12-26 | Reel (35s text) | Back to normal — 08:00, moved to 10:39 (late approval) | posts/2026-12-26-back-to-normal | published 2026-12-26 10:41 (media 18105331328677054) |
 | 2026-12-26 | Carousel (6) | I thought I had to love every rep — 11:30, moved to 13:09 (spacing) | posts/2026-12-26-love-every-rep | approved |
 | 2026-12-26 | Reel (35s text) | Saturday after Christmas: back in, 3 moves — 14:30, moved to 15:39 (spacing) | posts/2026-12-26-saturday-back-in | approved |
 | 2026-12-26 | Carousel (6) | 4 lines for a slow Saturday — 18:00, moved to 18:09 (spacing) | posts/2026-12-26-lines-slow-saturday | approved |
