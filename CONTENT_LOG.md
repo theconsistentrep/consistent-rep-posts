@@ -166,5 +166,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-27 | Reel (35s text) | January can wait (not waiting for January) — 08:00, moved to 12:34 (late approval) | posts/2026-12-27-not-waiting-for-january | published 2026-12-27 12:34 (media 18455551453177733) |
 | 2026-12-27 | Carousel (6) | I thought short sessions didn't count — 11:30, moved to 15:03 (late approval) | posts/2026-12-27-short-sessions-count | published 2026-12-27 15:05 (media 18147062725619371) |
 | 2026-12-27 | Reel (35s text) | Sunday, empty gym: the 3 I usually wait for — 14:30, moved to 17:33 (spacing) | posts/2026-12-27-sunday-empty-gym | published 2026-12-27 17:35 (media 18003521499058812) |
-| 2026-12-27 | Carousel (6) | 4 lines for a Sunday night — 18:00, moved to 20:03 (spacing) | posts/2026-12-27-lines-sunday-night | approved |
+| 2026-12-27 | Carousel (6) | 4 lines for a Sunday night — 18:00, moved to 20:03 (spacing) | posts/2026-12-27-lines-sunday-night | published 2026-12-27 20:05 (media 18120884081151680) |
 | 2026-12-27 | Reel (35s text) | One habit you're keeping into 2027 (comment CTA) — 21:00, moved to 22:33 (spacing) | posts/2026-12-27-keeping-into-2027 | approved |
