@@ -7,7 +7,7 @@ scenes = [
  ('s1', "<div class='n'>01</div><h2>It never<br>worked.</h2><p>I’d end the year tired<br>and start January feeling<br>like I needed a break.</p>"),
  ('s2', "<div class='n'>02</div><h2>Now it’s<br>a normal week.</h2><p>Same sessions I’d do<br>in March or in July.<br>Nothing extra.</p>"),
  ('s3', "<div class='n'>03</div><h2>The year’s<br>already done.</h2><p>Four days can’t change<br>it much. All the ordinary<br>weeks before them did.</p>"),
- ('turn', "<h2>Just a<br><span class='a'>Monday.</span></h2><p>Today isn’t a last chance.<br>It’s one more ordinary<br>day of training.</p>"),
+ ('turn', "<h2>Just a<br><span class='a'>Tuesday.</span></h2><p>Today isn’t a last chance.<br>It’s one more ordinary<br>day of training.</p>"),
  ('end', "<h1 class='e'>Finish<br><span class='a'>normal.</span></h1><p class='sub'>Save this for next December<br>Follow @theconsistentrep</p>"),
 ]
 CSS=f"""*{{margin:0;padding:0;box-sizing:border-box}}

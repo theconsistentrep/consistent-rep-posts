@@ -8,8 +8,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 BG = "#16161A"; CREAM = "#F4EFE8"; ACCENT = "#FF6B3D"; MUTED = "#A7A29A"
 slides = [
- {'kind': 'cover', 'kicker': 'THE CONSISTENT REP', 'title': "4 lines for the<br>last Monday<br>of the <span class='a'>year.</span>", 'foot': 'Swipe →'},
- {'kind': 'habit', 'n': '01', 'title': 'Start this week<br>like any other.', 'body': 'It doesn’t need to be<br>special. It just needs<br>a first session.'},
+ {'kind': 'cover', 'kicker': 'THE CONSISTENT REP', 'title': "4 lines for the<br>last Tuesday<br>of the <span class='a'>year.</span>", 'foot': 'Swipe →'},
+ {'kind': 'habit', 'n': '01', 'title': 'Treat this week<br>like any other.', 'body': 'It doesn’t need to be<br>special. It just needs<br>a first session.'},
  {'kind': 'habit', 'n': '02', 'title': 'I don’t owe<br>the year anything.', 'body': 'No catching up, no<br>proving. I train because<br>I like who it makes me.'},
  {'kind': 'habit', 'n': '03', 'title': 'Half a routine<br>still counts.', 'body': 'Holiday weeks are messy.<br>Two sessions instead of<br>four is still a week.'},
  {'kind': 'habit', 'n': '04', 'title': 'January<br>isn’t a restart.', 'body': 'It’s the next page of the<br>same notebook. I’m just<br>turning it over.'},
