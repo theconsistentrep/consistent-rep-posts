@@ -170,6 +170,6 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-27 | Reel (35s text) | One habit you're keeping into 2027 (comment CTA) — 21:00, moved to 22:33 (spacing) | posts/2026-12-27-keeping-into-2027 | published 2026-12-27 22:35 (media 18239351206326264) |
 | 2026-12-28 | Reel (35s text) | No big finish — 08:00 | posts/2026-12-28-no-big-finish | draft |
 | 2026-12-28 | Carousel (6) | I thought easy weeks were wasted — 11:30 | posts/2026-12-28-easy-weeks-wasted | draft |
-| 2026-12-28 | Reel (35s text) | Last Monday: 3 lifts I checked against January — 14:30 | posts/2026-12-28-checked-against-january | draft |
+| 2026-12-28 | Reel (35s text) | Last Monday: 3 lifts I checked against January — 14:30 | posts/2026-12-28-checked-against-january | published 2026-12-28 21:58 (media 18133935728296490) |
 | 2026-12-28 | Carousel (6) | 4 lines for the last Monday of the year — 18:00 | posts/2026-12-28-lines-last-monday | draft |
 | 2026-12-28 | Reel (35s text) | What did 2026 teach you? (comment CTA) — 21:00 | posts/2026-12-28-lesson-2026-taught-you | draft |
