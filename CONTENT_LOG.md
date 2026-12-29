@@ -173,3 +173,4 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-28 | Reel (35s text) | Last Monday: 3 lifts I checked against January — 14:30 | posts/2026-12-28-checked-against-january | published 2026-12-28 21:58 (media 18133935728296490) |
 | 2026-12-29 | Carousel (6) | 4 lines for the last Monday of the year — reworded to last Tuesday — 18:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lines-last-monday | approved |
 | 2026-12-29 | Reel (35s text) | What did 2026 teach you? (comment CTA) — 21:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lesson-2026-taught-you | approved |
+| 2026-12-29 | Reel (35s text) | Tuesday chest: the 3 moves I used to avoid — 14:30 | posts/2026-12-29-tuesday-chest-avoided | draft |
