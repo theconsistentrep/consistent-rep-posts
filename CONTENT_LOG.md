@@ -169,7 +169,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-27 | Carousel (6) | 4 lines for a Sunday night — 18:00, moved to 20:03 (spacing) | posts/2026-12-27-lines-sunday-night | published 2026-12-27 20:05 (media 18120884081151680) |
 | 2026-12-27 | Reel (35s text) | One habit you're keeping into 2027 (comment CTA) — 21:00, moved to 22:33 (spacing) | posts/2026-12-27-keeping-into-2027 | published 2026-12-27 22:35 (media 18239351206326264) |
 | 2026-12-29 | Reel (35s text) | No big finish — 08:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-no-big-finish | published 2026-12-29 08:00 (media 18107048438066050) |
-| 2026-12-29 | Carousel (6) | I thought easy weeks were wasted — 11:30 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-easy-weeks-wasted | approved |
+| 2026-12-29 | Carousel (6) | I thought easy weeks were wasted — 11:30 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-easy-weeks-wasted | published 2026-12-29 11:31 (media 18139470484869848) |
 | 2026-12-28 | Reel (35s text) | Last Monday: 3 lifts I checked against January — 14:30 | posts/2026-12-28-checked-against-january | published 2026-12-28 21:58 (media 18133935728296490) |
 | 2026-12-29 | Carousel (6) | 4 lines for the last Monday of the year — reworded to last Tuesday — 18:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lines-last-monday | approved |
 | 2026-12-29 | Reel (35s text) | What did 2026 teach you? (comment CTA) — 21:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lesson-2026-taught-you | approved |
