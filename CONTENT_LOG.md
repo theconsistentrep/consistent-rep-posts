@@ -177,5 +177,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-30 | Reel (35s text) | I don't need a new me — 08:00, moved to 11:19 (late approval) | posts/2026-12-30-dont-need-a-new-me | published 2026-12-30 11:19 (media 18180159352503959) |
 | 2026-12-30 | Carousel (6) | I thought I needed the right gear — 11:30, moved to 13:49 (spacing) | posts/2026-12-30-right-gear | published 2026-12-30 13:50 (media 17921159562504460) |
 | 2026-12-30 | Reel (35s text) | Wednesday: my 2026 top 3 (the moves I did most) — 14:30, moved to 16:19 (spacing) | posts/2026-12-30-most-done-2026 | published 2026-12-30 16:20 (media 18085266635393474) |
-| 2026-12-30 | Carousel (6) | 4 lines for an unfinished year — 18:00, moved to 18:49 (spacing) | posts/2026-12-30-lines-year-unfinished | approved |
+| 2026-12-30 | Carousel (6) | 4 lines for an unfinished year — 18:00, moved to 18:49 (spacing) | posts/2026-12-30-lines-year-unfinished | published 2026-12-30 18:50 (media 18116115893263234) |
 | 2026-12-30 | Reel (35s text) | Your first session of 2027: when? (comment CTA) — 21:00, moved to 21:19 (spacing) | posts/2026-12-30-first-session-2027 | approved |
