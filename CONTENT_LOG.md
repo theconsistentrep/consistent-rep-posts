@@ -174,3 +174,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-29 | Carousel (6) | 4 lines for the last Monday of the year — reworded to last Tuesday — 18:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lines-last-monday | published 2026-12-29 18:00 (media 17917519314570566) |
 | 2026-12-29 | Reel (35s text) | What did 2026 teach you? (comment CTA) — 21:00 (moved from 2026-12-28; publish already scheduled from the 2026-12-28 session) | posts/2026-12-28-lesson-2026-taught-you | published 2026-12-29 21:00 (media 17958197841123693) |
 | 2026-12-29 | Reel (35s text) | Tuesday chest: the 3 moves I used to avoid — 14:30 | posts/2026-12-29-tuesday-chest-avoided | draft |
+| 2026-12-30 | Reel (35s text) | I don't need a new me — 08:00 | posts/2026-12-30-dont-need-a-new-me | draft |
+| 2026-12-30 | Carousel (6) | I thought I needed the right gear — 11:30 | posts/2026-12-30-right-gear | draft |
+| 2026-12-30 | Reel (35s text) | Wednesday: my 2026 top 3 (the moves I did most) — 14:30 | posts/2026-12-30-most-done-2026 | draft |
+| 2026-12-30 | Carousel (6) | 4 lines for an unfinished year — 18:00 | posts/2026-12-30-lines-year-unfinished | draft |
+| 2026-12-30 | Reel (35s text) | Your first session of 2027: when? (comment CTA) — 21:00 | posts/2026-12-30-first-session-2027 | draft |
