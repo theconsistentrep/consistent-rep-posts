@@ -182,5 +182,5 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-31 | Reel (35s text) | Leaving the guilt in 2026 — 08:00, moved to 10:34 (late approval) | posts/2026-12-31-leaving-the-guilt | published 2026-12-31 10:34 (media 18126162667954908) |
 | 2026-12-31 | Carousel (6) | I thought stretching was optional — 11:30, moved to 13:05 (late approval) | posts/2026-12-31-stretching-optional | published 2026-12-31 13:06 (media 18480584410189869) |
 | 2026-12-31 | Reel (35s text) | New Year's Eve: last session of 2026, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-31-last-session-2026 | published 2026-12-31 15:35 (media 17950343496088253) |
-| 2026-12-31 | Carousel (6) | 4 lines for the last night of the year — 18:00 | posts/2026-12-31-lines-last-night | approved |
+| 2026-12-31 | Carousel (6) | 4 lines for the last night of the year — 18:00 | posts/2026-12-31-lines-last-night | published 2026-12-31 18:01 (media 18122261750613898) |
 | 2026-12-31 | Reel (35s text) | Save this for your first hard week (save/share CTA) — 21:00 | posts/2026-12-31-first-hard-week | approved |
