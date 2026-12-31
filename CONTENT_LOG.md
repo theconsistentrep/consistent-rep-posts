@@ -179,8 +179,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-30 | Reel (35s text) | Wednesday: my 2026 top 3 (the moves I did most) — 14:30, moved to 16:19 (spacing) | posts/2026-12-30-most-done-2026 | published 2026-12-30 16:20 (media 18085266635393474) |
 | 2026-12-30 | Carousel (6) | 4 lines for an unfinished year — 18:00, moved to 18:49 (spacing) | posts/2026-12-30-lines-year-unfinished | published 2026-12-30 18:50 (media 18116115893263234) |
 | 2026-12-30 | Reel (35s text) | Your first session of 2027: when? (comment CTA) — 21:00, moved to 21:19 (spacing) | posts/2026-12-30-first-session-2027 | published 2026-12-30 21:20 (media 18664663072028329) |
-| 2026-12-31 | Reel (35s text) | Leaving the guilt in 2026 — 08:00 | posts/2026-12-31-leaving-the-guilt | draft |
-| 2026-12-31 | Carousel (6) | I thought stretching was optional — 11:30 | posts/2026-12-31-stretching-optional | draft |
-| 2026-12-31 | Reel (35s text) | New Year's Eve: last session of 2026, 3 moves — 14:30 | posts/2026-12-31-last-session-2026 | draft |
-| 2026-12-31 | Carousel (6) | 4 lines for the last night of the year — 18:00 | posts/2026-12-31-lines-last-night | draft |
-| 2026-12-31 | Reel (35s text) | Save this for your first hard week (save/share CTA) — 21:00 | posts/2026-12-31-first-hard-week | draft |
+| 2026-12-31 | Reel (35s text) | Leaving the guilt in 2026 — 08:00, moved to 10:34 (late approval) | posts/2026-12-31-leaving-the-guilt | published 2026-12-31 10:34 (media 18126162667954908) |
+| 2026-12-31 | Carousel (6) | I thought stretching was optional — 11:30, moved to 13:05 (late approval) | posts/2026-12-31-stretching-optional | approved |
+| 2026-12-31 | Reel (35s text) | New Year's Eve: last session of 2026, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-31-last-session-2026 | approved |
+| 2026-12-31 | Carousel (6) | 4 lines for the last night of the year — 18:00 | posts/2026-12-31-lines-last-night | approved |
+| 2026-12-31 | Reel (35s text) | Save this for your first hard week (save/share CTA) — 21:00 | posts/2026-12-31-first-hard-week | approved |
