@@ -184,7 +184,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2026-12-31 | Reel (35s text) | New Year's Eve: last session of 2026, 3 moves — 14:30, moved to 15:35 (spacing) | posts/2026-12-31-last-session-2026 | published 2026-12-31 15:35 (media 17950343496088253) |
 | 2026-12-31 | Carousel (6) | 4 lines for the last night of the year — 18:00 | posts/2026-12-31-lines-last-night | published 2026-12-31 18:01 (media 18122261750613898) |
 | 2026-12-31 | Reel (35s text) | Save this for your first hard week (save/share CTA) — 21:00 | posts/2026-12-31-first-hard-week | published 2026-12-31 21:00 (media 18139017544707450) |
-| 2027-01-01 | Reel (35s text) | What I'm not changing in 2027 — 08:00, moved to 11:00 (late approval) | posts/2027-01-01-not-changing | approved |
+| 2027-01-01 | Reel (35s text) | What I'm not changing in 2027 — 08:00, moved to 11:00 (late approval) | posts/2027-01-01-not-changing | published 2027-01-01 11:00 (media 18122767757015024) |
 | 2027-01-01 | Carousel (6) | I thought I had to learn it all first — 11:30, moved to 13:30 (spacing) | posts/2027-01-01-learn-it-all-first | approved |
 | 2027-01-01 | Reel (35s text) | New Year's Day: first session of 2027, 3 moves — 14:30, moved to 16:00 (spacing) | posts/2027-01-01-first-session-2027 | approved |
 | 2027-01-01 | Carousel (6) | 4 lines for the first day of the year — 18:00, moved to 18:30 (spacing) | posts/2027-01-01-lines-first-day | approved |
