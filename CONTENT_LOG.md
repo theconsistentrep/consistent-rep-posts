@@ -190,7 +190,7 @@ One line per post, newest last. Status: draft / approved / published.
 | 2027-01-01 | Carousel (6) | 4 lines for the first day of the year — 18:00, moved to 18:30 (spacing) | posts/2027-01-01-lines-first-day | published 2027-01-01 18:31 (media 18057788573603026) |
 | 2027-01-01 | Reel (35s text) | How many days a week in 2027? (comment CTA) — 21:00 | posts/2027-01-01-days-a-week | published 2027-01-01 21:01 (media 17934619449182812) |
 | 2027-01-02 | Reel (35s text) | Day two is the real start — 08:00, moved to 12:25 (late approval) | posts/2027-01-02-day-two | published 2027-01-02 12:26 (media 18248109589316234) |
-| 2027-01-02 | Carousel (6) | I thought I had to feel ready — 11:30, moved to 14:55 (late approval, spacing) | posts/2027-01-02-feel-ready | approved |
+| 2027-01-02 | Carousel (6) | I thought I had to feel ready — 11:30, moved to 14:55 (late approval, spacing) | posts/2027-01-02-feel-ready | published 2027-01-02 14:56 (media 18146568277621189) |
 | 2027-01-02 | Reel (35s text) | Saturday pull day: first of 2027, 3 moves — 14:30, moved to 17:25 (spacing) | posts/2027-01-02-saturday-pull | approved |
 | 2027-01-02 | Carousel (6) | 4 lines for the first weekend — 18:00, moved to 19:55 (spacing) | posts/2027-01-02-lines-first-weekend | approved |
 | 2027-01-02 | Reel (35s text) | One move to learn in 2027? (comment CTA) — 21:00, moved to 22:25 (spacing) | posts/2027-01-02-move-to-learn | approved |
