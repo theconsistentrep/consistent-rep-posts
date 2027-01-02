@@ -189,8 +189,8 @@ One line per post, newest last. Status: draft / approved / published.
 | 2027-01-01 | Reel (35s text) | New Year's Day: first session of 2027, 3 moves — 14:30, moved to 16:00 (spacing) | posts/2027-01-01-first-session-2027 | published 2027-01-01 16:01 (media 17970874566275531) |
 | 2027-01-01 | Carousel (6) | 4 lines for the first day of the year — 18:00, moved to 18:30 (spacing) | posts/2027-01-01-lines-first-day | published 2027-01-01 18:31 (media 18057788573603026) |
 | 2027-01-01 | Reel (35s text) | How many days a week in 2027? (comment CTA) — 21:00 | posts/2027-01-01-days-a-week | published 2027-01-01 21:01 (media 17934619449182812) |
-| 2027-01-02 | Reel (35s text) | Day two is the real start — 08:00 | posts/2027-01-02-day-two | draft |
-| 2027-01-02 | Carousel (6) | I thought I had to feel ready — 11:30 | posts/2027-01-02-feel-ready | draft |
-| 2027-01-02 | Reel (35s text) | Saturday pull day: first of 2027, 3 moves — 14:30 | posts/2027-01-02-saturday-pull | draft |
-| 2027-01-02 | Carousel (6) | 4 lines for the first weekend — 18:00 | posts/2027-01-02-lines-first-weekend | draft |
-| 2027-01-02 | Reel (35s text) | One move to learn in 2027? (comment CTA) — 21:00 | posts/2027-01-02-move-to-learn | draft |
+| 2027-01-02 | Reel (35s text) | Day two is the real start — 08:00 | posts/2027-01-02-day-two | approved |
+| 2027-01-02 | Carousel (6) | I thought I had to feel ready — 11:30 | posts/2027-01-02-feel-ready | approved |
+| 2027-01-02 | Reel (35s text) | Saturday pull day: first of 2027, 3 moves — 14:30 | posts/2027-01-02-saturday-pull | approved |
+| 2027-01-02 | Carousel (6) | 4 lines for the first weekend — 18:00 | posts/2027-01-02-lines-first-weekend | approved |
+| 2027-01-02 | Reel (35s text) | One move to learn in 2027? (comment CTA) — 21:00 | posts/2027-01-02-move-to-learn | approved |
